@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fade & Forge | Premium Grooming Services</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Chivo&family=Gambetta:opsz,wght@9..72,400;9..72,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/CSS/final/services.css">
+</head>
+
+<body>
+    <header>
+        <div class="head-container">
+            <div class="logo">
+                <img src="assets/IMG/final project/pageloader-text-removebg-preview.png" alt="fade&forge">
+            </div>
+            <div class="menu">
+                <nav>
+                    <ul class="navmenu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a class="product" href="#">Products</a>
+                            <div class="submenu">
+                                <ul>
+                                    <li><a href="hairproduct.html">Hair Care</a></li>
+                                    <li><a href="skinproducts.html">Skin Care</a></li>
+                                    <li><a href="bodycare.html">Body Care</a></li>
+                                    <li><a href="beard.html">Beard care</a></li>
+                                    <li><a href="shave.html">Shave care</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="branches.html  ">Branches</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <!-- aside -->
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <aside>
+                <div class="logo">
+                    <img src="assets/IMG/final project/pageloader-text-removebg-preview.png" alt="fade&forge">
+                </div>
+                <nav>
+                    <ul class="navmenu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a onclick="show()" class="product" href="#">Products</a>
+                            <div class="submenu">
+                                <ul>
+                                    <li><a href="hairproduct.html">Hair Care</a></li>
+                                    <li><a href="skinproducts.html">Skin Care</a></li>
+                                    <li><a href="bodycare.html">Body Care</a></li>
+                                    <li><a href="beard.html">Beard care</a></li>
+                                    <li><a href="shave.html">Shave care</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="branches.html  ">Branches</a></li>
+                    </ul>
+                </nav>
+                <div class="close">
+                    <i class="fa-solid fa-x"></i>
+                </div>
+            </aside>
+        </div>
+    </header>
+    <div class="hero">
+        <video autoplay muted loop src="assets/IMG/final project/intro video.mp4"></video>
+    </div>
+    <section>
+        <section>
+            <div class="personalised">
+                <div data-aos="fade-right" class="select">
+                    <h1>Personalised Grooming</h1>
+                    <div class="sbtn">
+                        <button>Select Face Shape</button>
+                        <i class="fa-solid fa-angle-right"></i>
+                    </div>
+                    <div class="recommendation">
+                        <p>For Diamond face shape</p>
+                        <p>recommended: mid-taper</p>
+                    </div>
+                </div>
+                <div id="demo" class="carousel slide" style="width:300px" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="assets/IMG/final project/face shape/1.jpg" alt="Image 1" class="d-block"
+                                style="width:100%">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/IMG/final project/face shape/2.jpg" alt="Image 1" class="d-block"
+                                style="width:100%">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/IMG/final project/face shape/3.jpg" alt="Image 1" class="d-block"
+                                style="width:100%">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/IMG/final project/face shape/4.jpg" alt="Image 1" class="d-block"
+                                style="width:100%">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/IMG/final project/face shape/5.jpg" alt="Image 1" class="d-block"
+                                style="width:100%">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/IMG/final project/face shape/6.jpg" alt="Image 1" class="d-block"
+                                style="width:100%">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="premium-services">
+                <div data-aos="flip-left" class="service">
+                    <div class="img">
+                        <img src="assets/IMG/final project/haircut.avif" alt="">
+                        <h2>Haircut</h2>
+                    </div>
+                    <h6>Get a tailored haircut that suits your face shape and personality</h6>
+                    <div class="buybtn">
+                        <p>Starting from ₹399</p>
+                        <a href="branches.html"> <button>Book Now →</button></a>
+                    </div>
+                </div>
+                <div data-aos="flip-left" class="service">
+                    <div class="img">
+                        <img src="assets/IMG/final project/beard-styling.jpg" alt="">
+                        <h2>Beard styling</h2>
+                    </div>
+                    <h6>Get a sharp line-up, royal beard sculpting, or beard shape-up </h6>
+                    <div class="buybtn">
+                        <p>Starting from ₹349</p>
+                        <a href="branches.html"> <button>Book Now →</button></a>
+                    </div>
+                </div>
+                <div data-aos="flip-right" class="service">
+                    <div class="img">
+                        <img src="assets/IMG/final project/hair spa.jpg" alt="">
+                        <h2>Hair spa</h2>
+                    </div>
+                    <h6>Pamper your scalp with our intense hair spa treatment</h6>
+                    <div class="buybtn">
+                        <p>Starting from ₹599</p>
+                        <a href="branches.html"> <button>Book Now →</button></a>
+                    </div>
+                </div>
+                <div data-aos="flip-right" class="service">
+                    <div class="img">
+                        <img src="assets/IMG/final project/braid.jpg" alt="">
+                        <h2>Braids</h2>
+                    </div>
+                    <h6>From Viking warrior braids to clean cornrows and modern fusion styles</h6>
+                    <div class="buybtn">
+                        <p>Starting from ₹649</p>
+                        <a href="branches.html"> <button>Book Now →</button></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="thirdsec">
+                <h1>Our combos</h1>
+                <div class="packages-container">
+                    <div data-aos="fade-up" class="package-card">
+                        <div class="package-header">
+                            <h3>Royal Refresh Package</h3>
+                        </div>
+                        <div class="package-body">
+                            <p><strong>Includes:</strong> Haircut + Beard Styling + Hair Spa</p>
+                            <p>A total grooming experience with detox, restyling, and stress relief. Walk in tired, walk
+                                out
+                                royal.</p>
+                            <p><i class="fa-regular fa-clock"></i> <strong>Duration:</strong> 60–70 mins</p>
+                            <p>💰 <strong>Price:</strong> ₹1199</p>
+                            <div class="package-button">
+                                <a href="branches.html"> <button>Reserve Your Slot</button></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div data-aos="fade-up" class="package-card">
+                        <div class="package-header">
+                            <h3>The Alpha Braid Pack</h3>
+                        </div>
+                        <div class="package-body">
+                            <p><strong>Includes:</strong> Braiding + Beard Sculpt + Hair Oil Massage</p>
+                            <p>Make a bold statement. For trendsetters who want sharp looks with a touch of tradition.
+                            </p>
+                            <p><i class="fa-regular fa-clock"></i> <strong>Duration:</strong> 90 mins</p>
+                            <p>💰 <strong>Price:</strong> ₹1499</p>
+                            <div class="package-button">
+                                <a href="branches.html"> <button>Reserve Your Slot</button></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div data-aos="fade-up" class="package-card">
+                        <div class="package-header">
+                            <h3>Signature Grooming</h3>
+                        </div>
+                        <div class="package-body">
+                            <p><strong>Includes:</strong> Custom Haircut + Beard Design + Hair Spa + Face Clean-Up</p>
+                            <p>The ultimate self-care ritual. A complete transformation in one luxury session.</p>
+                            <p><i class="fa-regular fa-clock"></i> <strong>Duration:</strong> 90+ mins</p>
+                            <p>💰 <strong>Price:</strong> ₹1799</p>
+                            <div class="package-button">
+                                <a href="branches.html"> <button>Reserve Your Slot</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="expert">
+                <div class="first">
+                    <img src="assets/IMG/final project/alim hakim.jpg" alt="">
+                    <h3>Aalim Hakim</h3>
+                    <p class="role">Master of Men's Grooming</p>
+                    <p class="desc">Fades, beards, edgy transformations</p>
+                </div>
+                <div class="first">
+                    <img src="assets/IMG/final project/Jen Atkin.jpg" alt="">
+                    <h3>Jen Atkin</h3>
+                    <p class="role">Queen of Effortless Styles </p>
+                    <p class="desc">Voluminous waves, modern women's cuts</p>
+                </div>
+                <div class="first">
+                    <img src="assets/IMG/final project/Chris Appleton.png" alt="">
+                    <h3>Savio John Pereira</h3>
+                    <p class="role">Fashion & Editorial Hair Expert</p>
+                    <p class="desc">High-fashion styling, sharp lines, runway-inspired looks</p>
+                </div>
+            </div>
+        </section>
+    </section>
+    <footer>
+        <div class="foot">
+            <div class="colunms">
+                <h3>Get in Touch</h3>
+                <h5>Head Office</h5>
+                <p>420, Malabar Hill, Walkeshwar, Mumbai-400006</p>
+                <p>+91 8879740710</p>
+                <p>customerservice@fadeandforge.com</p>
+            </div>
+            <div class="colunms">
+                <h3>Useful Links</h3>
+                <p>Privacy policy</p>
+                <p>Shipping and return policy</p>
+            </div>
+            <div class="emailin colunms">
+                <h3>Be the First to Know!</h3>
+                <p>Subscribe to our mailing list and be the first to hear about exclusive offers</p>
+                <input placeholder="Enter your email" class="email" name="email" type="email" required>
+                <button class="emailbutton">Subscribe</button>
+            </div>
+        </div>
+        <div class="copyright">
+            <div class="first">
+                <span>Copyright © 2025 forge&forge.</span>
+            </div>
+            <div class="second">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-x-twitter"></i>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script src="assets/JS/final/common.js"></script>
+
+</body>
+
+</html>
