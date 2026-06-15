@@ -30,6 +30,7 @@ button {
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 header {
@@ -79,7 +80,6 @@ header .menu .navmenu {
     gap: 50px;
 }
 
-
 .menu nav a {
     text-decoration: none;
     color: rgb(255, 255, 255);
@@ -119,9 +119,7 @@ header .menu .navmenu {
     .navmenu li:hover .submenu ul {
         display: block;
     }
-
 }
-
 
 /* hero banner */
 .hero img {
@@ -194,7 +192,9 @@ header .menu .navmenu {
     padding: 0 20px;
 }
 
-/* cardflip */
+/* ==========================================================================
+   EXECUTIVE LUXURY CARDS DESIGN (NO OVER-ZOOM EFFECT)
+   ========================================================================== */
 .mid-container {
     background-color: #eedecb;
     padding-bottom: 80px;
@@ -203,158 +203,131 @@ header .menu .navmenu {
 .location-card {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    padding: 30px 10px;
-    row-gap: 40px;
-    column-gap: 20px;
+    padding: 40px;
+    row-gap: 50px;
+    column-gap: 35px;
 }
 
-.card {
-    background-color: #eedecb;
-    margin: auto;
-    margin-top: 80px;
-    width: 400px;
-    height: 250px;
-    perspective: 1000px;
-    border: none;
-}
-
-.card-inner {
-    width: 100%;
-    height: 100%;
+.luxury-card {
     position: relative;
-    transform-style: preserve-3d;
-    transition: transform 0.999s;
+    width: 100%;
+    height: 360px;
+    background-color: #1a1a1a;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), box-shadow 0.4s ease;
 }
 
-.card:hover .card-inner {
-    transform: rotateY(180deg);
-}
-
-.card-front img {
-    width: 120px;
-    padding: 10px;
-    margin-bottom: 10px;
-}
-
-.card-front p {
-    font-size: 20px;
-    font-weight: 600;
-    margin-top: 10px;
-}
-
-.card-back p {
-    padding: 0 15px;
-    text-align: center;
-    font-size: 16px;
-}
-
-.card-front,
-.card-back {
-    position: absolute;
+/* Base background image - No Zoom */
+.card-img-bg {
     width: 100%;
     height: 100%;
-    backface-visibility: hidden;
+    object-fit: cover;
+    display: block;
 }
 
-.card-front {
+/* Sleek subtle overlay shadow on hover */
+.card-gradient-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 15%, rgba(0, 0, 0, 0.3) 60%, rgba(0, 0, 0, 0.1) 100%);
+    transition: opacity 0.4s ease;
+}
+
+/* Elegant Info Glass Box at bottom */
+.card-info-box {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    display: flex;
+    flex-direction: column;
+}
+
+.card-city-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 0px;
+    letter-spacing: 1px;
+    font-family: 'Playfair Display', serif;
+    transition: margin 0.4s ease;
+}
+
+/* Hidden details area that smoothly slides up */
+.card-hidden-details {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.4s cubic-bezier(0.25, 1, 0.5, 1), opacity 0.3s ease;
+}
+
+.card-address {
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: #e0e0e0;
+    margin-top: 12px;
+    margin-bottom: 18px;
+}
+
+.card-address strong {
+    color: #ffc107; /* Luxury Premium Gold Accent */
+}
+
+/* High-end Minimalist Button */
+.luxury-btn {
+    width: 100%;
+    background-color: #ffc107;
+    color: #111111;
+    font-weight: 600;
+    border: none;
+    padding: 12px;
+    font-size: 13px;
+    cursor: pointer;
+    border-radius: 4px;
+    letter-spacing: 1.2px;
+    transition: all 0.3s ease;
+}
+
+.luxury-btn:hover {
     background-color: #ffffff;
     color: #000000;
-    display: flex;
-    align-items: center;
-    border: 1px solid #000000;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    border-radius: 10px;
-    justify-content: center;
-    font-size: 24px;
-    transform: rotateY(0deg);
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2);
 }
 
-.card-back {
-    color: #000000;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    border: 1px solid #000000;
-    border-radius: 10px;
-    justify-content: space-around;
-    font-size: 24px;
-    transform: rotateY(180deg);
+/* Hover States: Only slide content up smoothly */
+.luxury-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
 }
 
-.card-back {
-    font-size: 15px;
+.luxury-card:hover .card-info-box {
+    background: rgba(0, 0, 0, 0.85); /* Deep dark look on hover */
+    backdrop-filter: blur(5px);
 }
 
-.card-back button {
-    background-color: rgba(0, 0, 0, 0.7);
-    color: white;
-    font-weight: 500;
-    border: none;
-    padding: 12px 30px;
-    font-size: 14px;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
+.luxury-card:hover .card-city-title {
+    margin-bottom: 5px;
 }
 
-.card-back button:hover {
-    background-color: #000;
+.luxury-card:hover .card-hidden-details {
+    max-height: 150px; /* Expands smoothly */
+    opacity: 1;
 }
 
-.confirm {
-    text-align: center;
-}
-
-.mumbai {
-    padding: 10px;
-    color: #000000;
-    font-weight: bolder;
-    background-image: url(../../IMG/mumbai-locc.jpg);
-    background-size: cover;
-}
-
-.goa {
-    padding: 10px;
-    color: #ffffff;
-    font-weight: bolder;
-    background-image: url(../../IMG/goa-loc.jpg);
-    background-size: cover;
-}
-
-.chennai {
-    padding: 10px;
-    color: #000000;
-    font-weight: bolder;
-    background-image: url(../../IMG/chennai-loc.jpg);
-    background-size: cover;
-}
-
-.hyderabad {
-    padding: 10px;
-    color: #000000;
-    font-weight: bolder;
-    background-image: url(../../IMG/hyderabad-loc.jpg);
-    background-size: cover;
-}
-
-.kolkata {
-    padding: 10px;
-    color: #000000;
-    font-weight: bolder;
-    background-image: url(../../IMG/kolkata-loc.avif);
-    background-size: cover;
-}
-
-.bangalore {
-    padding: 10px;
-    color: #000000;
-    font-weight: bolder;
-    background-image: url(../../IMG/bangalore-loc.jpeg);
-    background-size: cover;
-}
-
-/* form */
+/* ==========================================================================
+   FORM MODAL & POPUP STYLES
+   ========================================================================= */
 .modal-content select,
 .modal-content input[type="date"],
 .modal-content input[type="time"] {
@@ -412,6 +385,7 @@ header .menu .navmenu {
     border: none;
     cursor: pointer;
     border-radius: 5px;
+    width: 100%;
 }
 
 .close-btn {
@@ -495,7 +469,6 @@ aside a {
 aside nav ul {
     margin-top: 10px;
     margin-left: 25px;
-
 }
 
 aside nav li {
@@ -537,6 +510,14 @@ body.hidden {
     display: none;
 }
 
+/* RESPONSIVE DESIGN BREAKPOINTS */
+@media (max-width: 992px) {
+    .location-card {
+        grid-template-columns: 1fr 1fr;
+        padding: 20px;
+    }
+}
+
 @media (max-width: 768px) {
     .hamburger {
         text-align: end;
@@ -554,7 +535,7 @@ body.hidden {
     }
 
     .head-container {
-        grid-template-columns: 2fr 1fr;
+        grid-template-columns: 1fr 1fr;
     }
 
     .submenu li {
@@ -565,18 +546,31 @@ body.hidden {
         margin-top: 15px;
         margin-left: 0;
     }
+    
     body.hidden {
-    padding-right: 0;
-}
+        padding-right: 0;
+    }
 
     .location-card {
         grid-template-columns: 1fr;
         gap: 30px;
+        padding: 15px;
     }
 
-    .card {
-        width: 90%;
-        height: 260px;
+    .luxury-card {
+        height: 320px;
+        width: 95%;
+        margin: auto;
+    }
+    
+    /* Mobile standard behavior: keep content always slightly visible or touch optimized */
+    .luxury-card .card-info-box {
+        background: rgba(0, 0, 0, 0.8);
+    }
+    
+    .luxury-card .card-hidden-details {
+        max-height: 150px;
+        opacity: 1;
     }
 
     .state-heading {
@@ -592,10 +586,6 @@ body.hidden {
 
     .layer p {
         font-size: 1.2rem;
-    }
-
-    .head-container {
-        grid-template-columns: 1fr 1fr;
     }
 
     .menu ul {
@@ -619,10 +609,6 @@ body.hidden {
     .modal-content button {
         font-size: 14px;
         padding: 10px;
-    }
-
-    .modal-content button {
-        padding: 10px 15px;
     }
 
     .close-btn {
