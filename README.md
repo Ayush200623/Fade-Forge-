@@ -1,4 +1,4 @@
-# 🏢 Fade & Forge - Premium Interior Design Portfolio
+# 🏢 Fade & Forge - Premium Hair Salon Management System
 
 Welcome to the official repository of **Fade & Forge**! This is a modern, clean, and fully responsive frontend website designed specifically for an interior design and architecture studio. The project focuses on high-quality visuals, minimal layout patterns, and intuitive navigation to showcase premium spatial designs.
 
